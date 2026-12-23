@@ -3,12 +3,13 @@
   "minAppVersion": "1.7.2",
   "notes": [
     "An Update button appears when a new version is out",
-    "Settings shows your version and a Check now button"
+    "Settings shows your version and a Check now button",
+    "Obsidian no longer gets stuck loading when it starts with Hydro log open"
   ],
   "files": {
     "main.js": {
-      "size": 4493709,
-      "sha256": "b2bfab36036cd4875248478f82d04df06f32272f6fc8cfc9afc14b2b1dcd535e"
+      "size": 4493877,
+      "sha256": "b9bfe4b396df702a69aba2d8ce42bf41f65544503afdf1ace0a758d6ae98c0ba"
     },
     "styles.css": {
       "size": 1161,
