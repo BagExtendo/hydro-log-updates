@@ -1,15 +1,14 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "An Update button appears when a new version is out",
-    "Settings shows your version and a Check now button",
-    "Obsidian no longer gets stuck loading when it starts with Hydro log open"
+    "Get from Notion: one press in Projects or Journal brings in what you wrote in Notion",
+    "Notion pages are sorted into the project with a matching name, and you can link a page to a project"
   ],
   "files": {
     "main.js": {
-      "size": 4494283,
-      "sha256": "c68bd799da155a137a2a1291e1b7f3d20aab92cb4341414bec4a16d508b29e66"
+      "size": 4532475,
+      "sha256": "206284b09344755b89a2336bec6aee39e03e0e09f282aa78f8f7f167b847bdbd"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +16,7 @@
     },
     "manifest.json": {
       "size": 295,
-      "sha256": "6af567cb37ce48d06997af2cc33e33ab778fbc5d77055d200533d1852dce7263"
+      "sha256": "7156a47b380c8ee033aa159925343aeca5acf23661e99f9e2087d5dd61e4518d"
     }
   }
 }
