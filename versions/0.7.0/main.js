@@ -150,7 +150,7 @@ class Notes {
 }
 
 // ---------- updates: read from a GitHub repository, checked, then put in place of the old files ----------
-const REPO = 'BagExtendo/hydro-log-updates', GITHUB = 'https://api.github.com';
+const REPO = 'BagExtendo/hydro-log-updates', GITHUB = 'https://api.github.com', KEYS = 'https://github.com/settings/personal-access-tokens/new?name=Hydro+log+updates&target_name=BagExtendo&expires_in=366&contents=read';
 const PARTS = ['main.js', 'styles.css', 'manifest.json']; // the manifest goes last: until it is there, the old version still counts
 const HOURS = 36e5;
 const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
@@ -344,7 +344,8 @@ class Tab extends PluginSettingTab {
   updates() { const u = this.p.updates, c = this.up; if (!c) return; const f = u.found, typing = c.querySelector('input'); if (typing && typing.value && typing === document.activeElement) return; c.empty();
     const s = new Setting(c).setName('Updates').setDesc('You have version ' + u.have + '. ' + u.status); if (f && f.notes.length) s.addButton((b) => b.setButtonText('What’s new').onClick(() => new News(this.app, u).open()));
     if (f && !f.needs) s.addButton((b) => b.setButtonText('Update').setCta().setDisabled(u.busy).onClick(() => u.install())); else s.addButton((b) => b.setButtonText('Check now').onClick(async () => { b.setButtonText('Checking…').setDisabled(true); await u.check(true); this.updates(); }));
-    if (!u.needsKey && !u.key) return; let v = ''; const k = new Setting(c).setName('GitHub key for updates').setDesc(u.key ? 'A key is saved on this device. Paste a new one to replace it.' : 'Lets Hydro log read your private updates. It is kept on this device only and is not synced.');
+    if (!u.needsKey && !u.key) return; let v = ''; const k = new Setting(c).setName('GitHub key for updates').setDesc(u.key ? 'A key is saved on this device. Paste a new one to replace it.' : 'Lets Hydro log read your private updates. Press “Make a key”, choose “Only select repositories”, pick hydro-log-updates, generate the key and paste it here. It stays on this device and is not synced.');
+    k.addButton((b) => b.setButtonText('Make a key').onClick(() => window.open(KEYS)));
     k.addText((t) => { t.setPlaceholder('github_pat_…').onChange((x) => { v = x.trim(); }); t.inputEl.type = 'password'; t.inputEl.autocomplete = 'off'; }); k.addButton((b) => b.setButtonText('Save').onClick(async () => { if (!v) return new Notice('Paste the key first.'); if (!u.p.local('update-key', v)) return new Notice('The key could not be saved on this device.'); c.querySelector('input').value = ''; await u.check(true); this.updates(); }));
     if (u.key) k.addExtraButton((b) => b.setIcon('trash-2').setTooltip('Remove the key').onClick(() => { u.p.local('update-key', null); u.needsKey = true; u.said = ''; this.updates(); })); }
   display() { const c = this.containerEl; c.empty(); this.up = c.createDiv(); this.updates();
