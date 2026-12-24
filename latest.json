@@ -1,15 +1,14 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Bring in everything from Notion at once: project pages go to their project, the rest go to Notes",
-    "Open a Notion database, see every page in it, and bring in all of them or the ones you tick",
-    "Notion’s sign-in opens in your normal browser"
+    "Get from Notion sorts many pages into groups, with a suggestion for each",
+    "Logs, courses and books can go on one shared note, and later pages are added to it"
   ],
   "files": {
     "main.js": {
-      "size": 4554268,
-      "sha256": "81b1a975471bc3e22562fcab95136c92333c493201c4850da18afbc85ca4c571"
+      "size": 4573763,
+      "sha256": "975ff38e4c46f1f240a64fe21fd4df5444daf272f7bf19ac33c93d1806182a43"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "bdadac9952e553fc949bc8fab146d488312fa50f9672cf0601b230e3d3065d62"
+      "sha256": "a651924aae5421f73be62458930e191b5c3f001c2f81f7f30395117f4f86baaa"
     }
   }
 }
