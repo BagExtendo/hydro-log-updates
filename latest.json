@@ -1,22 +1,23 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Get from Notion shows a list first: approve all pages, or just the ones you tick",
-    "Nothing is added until you approve it, and pages you leave out wait for next time"
+    "Bring in everything from Notion at once: project pages go to their project, the rest go to Notes",
+    "Open a Notion database, see every page in it, and bring in all of them or the ones you tick",
+    "Notion’s sign-in opens in your normal browser"
   ],
   "files": {
     "main.js": {
-      "size": 4538281,
-      "sha256": "dd2eca95d5d1613c643e1cc99d9b8f35121f67cf3a516f4402ac2cce2ef9496a"
+      "size": 4554268,
+      "sha256": "81b1a975471bc3e22562fcab95136c92333c493201c4850da18afbc85ca4c571"
     },
     "styles.css": {
       "size": 1161,
       "sha256": "0804e305d43c4251bd1347a9a8e497bec410c6c340205b669e0d433c9d6e0137"
     },
     "manifest.json": {
-      "size": 295,
-      "sha256": "387817ebac5fbb571bda777ae1430e49d606abd9f02eb089cc15afa3f70efad4"
+      "size": 296,
+      "sha256": "bdadac9952e553fc949bc8fab146d488312fa50f9672cf0601b230e3d3065d62"
     }
   }
 }
