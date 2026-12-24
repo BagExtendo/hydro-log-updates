@@ -1,14 +1,14 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Get from Notion: one press in Projects or Journal brings in what you wrote in Notion",
-    "Notion pages are sorted into the project with a matching name, and you can link a page to a project"
+    "Get from Notion shows a list first: approve all pages, or just the ones you tick",
+    "Nothing is added until you approve it, and pages you leave out wait for next time"
   ],
   "files": {
     "main.js": {
-      "size": 4532475,
-      "sha256": "206284b09344755b89a2336bec6aee39e03e0e09f282aa78f8f7f167b847bdbd"
+      "size": 4538281,
+      "sha256": "dd2eca95d5d1613c643e1cc99d9b8f35121f67cf3a516f4402ac2cce2ef9496a"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +16,7 @@
     },
     "manifest.json": {
       "size": 295,
-      "sha256": "7156a47b380c8ee033aa159925343aeca5acf23661e99f9e2087d5dd61e4518d"
+      "sha256": "387817ebac5fbb571bda777ae1430e49d606abd9f02eb089cc15afa3f70efad4"
     }
   }
 }
