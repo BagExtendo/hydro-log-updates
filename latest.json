@@ -1,14 +1,15 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Get from Notion sorts many pages into groups, with a suggestion for each",
-    "Logs, courses and books can go on one shared note, and later pages are added to it"
+    "Home on iPhone shows what is on now or next, then today's schedule, to-dos and habits",
+    "Schedule on iPhone starts at the current hour: swipe to change the day, tap an item to check it off, press + to add",
+    "Projects filters fit on one line, and Get from Notion shows more groups at once on iPhone"
   ],
   "files": {
     "main.js": {
-      "size": 4573763,
-      "sha256": "975ff38e4c46f1f240a64fe21fd4df5444daf272f7bf19ac33c93d1806182a43"
+      "size": 4587941,
+      "sha256": "6e196fbb88cc67bd27faeff06a4d2906620663fc8e5013b74a09718237972664"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "a651924aae5421f73be62458930e191b5c3f001c2f81f7f30395117f4f86baaa"
+      "sha256": "8756e6a1e096e1a5d98982fe8363d51c521fd8c8a909e805661ab88a9de04a41"
     }
   }
 }
