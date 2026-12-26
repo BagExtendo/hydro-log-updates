@@ -1,13 +1,14 @@
 {
-  "version": "0.18.1",
+  "version": "0.18.2",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Every wishlist tag has a + inside its bubble: press it to add a subtag"
+    "Subtags now sit inside their tag's bubble, which grows to hold them as a list",
+    "Any tag or subtag can hold several subtags"
   ],
   "files": {
     "main.js": {
-      "size": 4690462,
-      "sha256": "e00552ac4093590e876cef1feeeca0ca2f3e7d3393e6e964379cabbbc3c59517"
+      "size": 4732143,
+      "sha256": "852ed57a518d0232631d91addb2f56f44e6735bd53309f6deca02dacada14b3d"
     },
     "styles.css": {
       "size": 1161,
@@ -15,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "3a721a155b5e2e91cf4076cdb80f31c7bd3f3dd2f9104f6e607c6c9af494ec0c"
+      "sha256": "be22edcd0d12d0065e4ac45bc92bc1f3c8a998cf8196c4b2654637b263c053f8"
     }
   }
 }
