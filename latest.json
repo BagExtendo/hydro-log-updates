@@ -1,15 +1,13 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.1",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Wishlist tags: type a tag and press Enter to make it a button",
-    "Each tag you pick has an \"+ Add a subtag\" button",
-    "The big XP bar on Your journey now fills its full height"
+    "Every wishlist tag has a + inside its bubble: press it to add a subtag"
   ],
   "files": {
     "main.js": {
-      "size": 4689767,
-      "sha256": "462a16da82455cacdb8c8b220b6c644ec21e7f077fd941404762992a9ca0371d"
+      "size": 4690462,
+      "sha256": "e00552ac4093590e876cef1feeeca0ca2f3e7d3393e6e964379cabbbc3c59517"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +15,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "a1f95b5a5be098c9ceb406bd20751ab44048c316ed794021c96d1ee98aaf231a"
+      "sha256": "3a721a155b5e2e91cf4076cdb80f31c7bd3f3dd2f9104f6e607c6c9af494ec0c"
     }
   }
 }
