@@ -1,0 +1,9 @@
+{
+  "id": "hydro-log",
+  "name": "Hydro log",
+  "version": "0.18.0",
+  "minAppVersion": "1.7.2",
+  "description": "Your day in one place: schedule, habits, routines, projects, goals, money, journal and notes, saved as Markdown in one folder.",
+  "author": "BagExtendo",
+  "isDesktopOnly": false
+}
