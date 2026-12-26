@@ -1,0 +1,10 @@
+.workspace-leaf-content[data-type="hydro-log-view"] .view-content.hydro-log-content { padding: 0; overflow: hidden; position: relative; }
+.is-phone .workspace-leaf-content[data-type="hydro-log-view"] .view-content.hydro-log-content { padding-bottom: var(--view-bottom-spacing, 0px); }
+.hydro-log-frame { display: block; width: 100%; height: 100%; border: 0; background: #1d2620; }
+.hydro-log-wait { position: absolute; inset: 0; display: grid; place-content: center; padding: 24px; text-align: center; color: var(--text-muted); pointer-events: none; }
+.hydro-log-retry { position: absolute; left: 50%; top: 58%; transform: translateX(-50%); }
+.hydro-log-anew { top: calc(58% + 48px); }
+.view-content.hydro-log-content:has(> .hydro-log-bar) { display: flex; flex-direction: column; }
+.hydro-log-bar ~ .hydro-log-frame { flex: 1; min-height: 0; height: auto; }
+.hydro-log-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; background: var(--background-secondary); color: var(--text-normal); border-bottom: 1px solid var(--background-modifier-border); font-size: var(--font-ui-small); }
+.hydro-log-bar span { flex: 1 1 auto; }

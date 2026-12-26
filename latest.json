@@ -1,14 +1,14 @@
 {
-  "version": "0.18.2",
+  "version": "0.19.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Subtags now sit inside their tag's bubble, which grows to hold them as a list",
-    "Any tag or subtag can hold several subtags"
+    "Edit tags and subtags right in their bubbles: press \"Edit tags\", then press a tag",
+    "Rename it, move it under another tag, or delete it, with Undo"
   ],
   "files": {
     "main.js": {
-      "size": 4732143,
-      "sha256": "852ed57a518d0232631d91addb2f56f44e6735bd53309f6deca02dacada14b3d"
+      "size": 4770983,
+      "sha256": "82ee909f1ba47fe1da875194cbde40b939377206d560e8d515a68ca6d6b2c513"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "be22edcd0d12d0065e4ac45bc92bc1f3c8a998cf8196c4b2654637b263c053f8"
+      "sha256": "23bc8521c69e83905750d5dee12a2ad5db8fc034d5dbca437c0f3aa8bd404991"
     }
   }
 }
