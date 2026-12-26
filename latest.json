@@ -1,15 +1,15 @@
 {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Wishlist tags can have subtags, such as Kids > Toys > Age 1-2y",
-    "Subtags show in the filters after you click the tag they are under",
-    "Rename a tag, or move it under another one"
+    "Your journey: a game-style page with your level, stats, trophies and story so far",
+    "It has its own button at the top of the menu, showing your level",
+    "Everything you already logged counts toward your level"
   ],
   "files": {
     "main.js": {
-      "size": 4657247,
-      "sha256": "d222c14774cdd866e847a1481894f3dbbd990404774d4e95559152fcd17b98cd"
+      "size": 4679518,
+      "sha256": "4d61ccd23ffb427579944f3e41956c720eee4e0bff190d99459b460699458a6d"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "daf3dfa97e95cf168d810b149382c4f542a65b905f5b2353916a721cc16a36d8"
+      "sha256": "72176943a7d7fbf698e658cb240e5b723450d13238751a91b0dc07d07c5d533f"
     }
   }
 }
