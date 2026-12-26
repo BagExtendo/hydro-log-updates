@@ -1,15 +1,15 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Wishlist: a gallery of things you want to buy, with Want, Bought, All and tags",
-    "Paste a link to fill in the title and picture, or add a photo yourself",
-    "The buying plan uses your budget to show when you can buy each thing"
+    "Wishlist tags can have subtags, such as Kids > Toys > Age 1-2y",
+    "Subtags show in the filters after you click the tag they are under",
+    "Rename a tag, or move it under another one"
   ],
   "files": {
     "main.js": {
-      "size": 4653508,
-      "sha256": "29ec1d9e85a16806da603949d6933dffc76c7591ac51e266049e107bdf619956"
+      "size": 4657247,
+      "sha256": "d222c14774cdd866e847a1481894f3dbbd990404774d4e95559152fcd17b98cd"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "7d38f58f073fbfd8b809c4bb6040195000ad17e3860e52baad86eb2addc539f7"
+      "sha256": "daf3dfa97e95cf168d810b149382c4f542a65b905f5b2353916a721cc16a36d8"
     }
   }
 }
