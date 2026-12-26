@@ -1,14 +1,14 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Edit tags and subtags right in their bubbles: press \"Edit tags\", then press a tag",
-    "Rename it, move it under another tag, or delete it, with Undo"
+    "Wishlist links: the price is found on many more shops, and it is the price now, not the crossed-out one",
+    "Get details tells you which price it found"
   ],
   "files": {
     "main.js": {
-      "size": 4770983,
-      "sha256": "82ee909f1ba47fe1da875194cbde40b939377206d560e8d515a68ca6d6b2c513"
+      "size": 4781983,
+      "sha256": "3d2f8ff2c9cc38f4ddfa60e1267991e4e95fc563eec6cfb7cbdf5e4503e05040"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "23bc8521c69e83905750d5dee12a2ad5db8fc034d5dbca437c0f3aa8bd404991"
+      "sha256": "a8b0a06460dbef168a797fdbe51ed57fa723e092ab98fc6bf8871ca7159f9da0"
     }
   }
 }
