@@ -1,15 +1,15 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Retention: a day counter with your purpose, under Self care and on Home",
-    "Log how each day feels, and see how it changes through a streak",
-    "Broken streaks are kept with what led to them, and you can write reflections"
+    "Wishlist: a gallery of things you want to buy, with Want, Bought, All and tags",
+    "Paste a link to fill in the title and picture, or add a photo yourself",
+    "The buying plan uses your budget to show when you can buy each thing"
   ],
   "files": {
     "main.js": {
-      "size": 4619331,
-      "sha256": "ea2018c3d0580fad865795873279c4ead3850c6918b627313b4ca6b56c09b11c"
+      "size": 4653508,
+      "sha256": "29ec1d9e85a16806da603949d6933dffc76c7591ac51e266049e107bdf619956"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "3e6a995be891b7662283d851abe6142f84aea4a21b111350a95da9722d80cc14"
+      "sha256": "7d38f58f073fbfd8b809c4bb6040195000ad17e3860e52baad86eb2addc539f7"
     }
   }
 }
