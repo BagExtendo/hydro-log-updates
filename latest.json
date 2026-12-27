@@ -1,15 +1,15 @@
 {
-  "version": "0.21.0",
+  "version": "0.22.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your journey has a new tab, Who I am: your goals become a mountain you climb, and you set a new one at each summit",
-    "See who you were, who you are and who you want to be, over time and compared with most US adults",
-    "Add your own skills and goals, and see whether what you do lines up with them"
+    "Your climber is now an RPG character: eight pieces of gear upgrade with your answers and finished goals, from Common to Mythic",
+    "Ranks from Copper to Apex Predator show where you stand among US adults, with the best next step to rank up",
+    "Tick your real-life accomplishments, and choose your climber's skin and hair"
   ],
   "files": {
     "main.js": {
-      "size": 4832907,
-      "sha256": "4c6b7891a5452f0a4d477f7aa1aa1b5c2b5dc97323262f3e161b808589fc4dd3"
+      "size": 4872705,
+      "sha256": "e2f5e1db4cd3b0393ad7590b6708ac654dc6b61f3bfadbf9f38f4533a49e8e7a"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "c14d1251d685451282f7ab366b0dde0ca710e792853dbf56ab1f2cc59889dc75"
+      "sha256": "d2b1b7609726b6691f2fbd8e9d13ee784a9d70e174712fa405b7937c25e4d76c"
     }
   }
 }
