@@ -1,15 +1,16 @@
 {
-  "version": "0.39.0",
+  "version": "0.40.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Good now counts after 10 practice days, next to Strong after 20 and Mastered after 100. You can still claim any level, but your score can go down until the practice is there",
-    "Ranks and Skills show the level you claim and the level that counts",
-    "A small note appears when you have claimed Good or higher for 60 days with fewer than 4 practice days. The weekly check highlights those claims, with one button to lower them"
+    "Your journey now opens on a living mountain scene: wind, snow, drifting clouds, sunlight, and one glass panel with your Self Progression rank",
+    "A two second entrance: the mountain appears first, then the glass, then your rank. With reduced motion on it is a short fade",
+    "Generational, Global and All-time sit quietly at the side as estimates. Press one to see more",
+    "Everything that builds your rank, with practice days and the weekly check, opens under “What builds this rank”"
   ],
   "files": {
     "main.js": {
-      "size": 4889656,
-      "sha256": "d74e5f9fe4fae5f7f5043a4f936b1780d8865d294cf68b8f26adb61983842394"
+      "size": 4737984,
+      "sha256": "63d55e90efcd639b1e7a95fb8e094eab38f48e145432e27aaae52cbb92f473d8"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "44667e9441187d034e063758bb2d41ad0ca2ff44626e34468f5cf3db05609b30"
+      "sha256": "ee4e7910944c4af5b6548068bd00bfd0426e2ab8440ff02c649464a459cdde13"
     }
   }
 }
