@@ -1,15 +1,15 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your generation has new emblems and names: Non, Bronze, Silver, Gold, Plat, Emerald, Diamond and Top 1%",
-    "Gold, Plat and Emerald have three steps in Your generation, 3 to 1, each with its own emblem",
+    "The world today has 14 new Current World emblems",
+    "Gold, Plat and Emerald have three steps in The world today, 3 to 1, each with its own emblem",
     "What it takes to reach each rank has not changed"
   ],
   "files": {
     "main.js": {
-      "size": 4945752,
-      "sha256": "19f83318485dd2dd764c719c412fe47468942f87222603390e3cb304468526f6"
+      "size": 4866280,
+      "sha256": "e1f70b472c40f7fe009360d36ee60786bb53c00cb2b4b7242dbffd4b02855da7"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "e8ac439f7f8f0b58e267c6b7d784943fed4b37fa9de5a293f1a559185c07fe7d"
+      "sha256": "d1bbdcb63671e8d3864530d0821800001c019fea66d55b1b4f1962a4e2f1f397"
     }
   }
 }
