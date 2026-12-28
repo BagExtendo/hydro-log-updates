@@ -1,15 +1,14 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your climber is now an RPG character: eight pieces of gear upgrade with your answers and finished goals, from Common to Mythic",
-    "Ranks from Copper to Apex Predator show where you stand among US adults, with the best next step to rank up",
-    "Tick your real-life accomplishments, and choose your climber's skin and hair"
+    "Daily reflections have a Pictures from your day section: add images of a view, a lesson learned or what inspired you, with a line about each.",
+    "Days with pictures show a camera on the Journal calendar, and the pictures are in that day's note."
   ],
   "files": {
     "main.js": {
-      "size": 4872705,
-      "sha256": "e2f5e1db4cd3b0393ad7590b6708ac654dc6b61f3bfadbf9f38f4533a49e8e7a"
+      "size": 4880406,
+      "sha256": "afc2e788f0071fb48fc3085b2a2a84fbf7befd298c4d04a1062e4ec9a30a28f6"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "d2b1b7609726b6691f2fbd8e9d13ee784a9d70e174712fa405b7937c25e4d76c"
+      "sha256": "2322598ca711725b050d72d7313923f20bc3645533d9f9b812c88067a5344878"
     }
   }
 }
