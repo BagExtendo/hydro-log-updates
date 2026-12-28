@@ -1,14 +1,15 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Add photos from an iPhone, Mac or Windows PC. iPhone HEIC photos now open everywhere, with nothing to convert first.",
-    "This works for pictures all over Hydro log, such as reflections, wishlist and affirmations."
+    "Your journey now has five tabs: Game, Metrics, Ranks, Distribution and Skills",
+    "Equip up to five skills of your own, log practice, level up, and unequip one to learn another",
+    "Sleep, Physical, Personal growth and Money are core skills and metrics that are always on"
   ],
   "files": {
     "main.js": {
-      "size": 4814830,
-      "sha256": "b0520c91cbf6d5b0ae41c46489df95c2d1aef5e81c0575cdf1d1c5f48bc7622c"
+      "size": 4821894,
+      "sha256": "dc89b658a0efae346d87a71b858b630b4fc018e94bae86c96bf9703bd3e47a37"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "d76533e4a10ab9cb1d6cdc7d8b0cacd7e4c61f6478f9137f282ab45d96b0bef1"
+      "sha256": "9f2979ce9d98a89098dcc90e4b3d157ddaacef1a10b1bfd6121a8d7264dda33c"
     }
   }
 }
