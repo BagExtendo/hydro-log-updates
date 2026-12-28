@@ -1,13 +1,15 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your generational emblems: Your generation has eight new ranks, from Behind to Legend, each with its own line"
+    "Your mastery rank has new emblems and names: Non, Bronze, Silver, Gold, Plat, Emerald, Diamond and Top 1%",
+    "Gold, Plat and Emerald have their own emblem for each step, 3 to 1, and the list of ranks shows every one",
+    "Scores and what you need for each rank have not changed"
   ],
   "files": {
     "main.js": {
-      "size": 4921852,
-      "sha256": "9b01692758f623bca858b09d15bedc6b4d90cb2b6ae05cb57ecd19b4adf1a0c5"
+      "size": 4936724,
+      "sha256": "8bb84a9b82a1546cd0a982be6b09539b4fe58d85b55ab7847a13c93d6b813103"
     },
     "styles.css": {
       "size": 1161,
@@ -15,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "a7c033cf067296341994e1df89678ca3886ccc72c034079e2ae5048fc02d3028"
+      "sha256": "dd90b86ff3139032cbdc19a96b6a0ae8ce22969e54db0d3619e201e8d0a055cc"
     }
   }
 }
