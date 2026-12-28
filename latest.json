@@ -1,14 +1,14 @@
 {
-  "version": "0.28.0",
+  "version": "0.29.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your rank now comes from mastery: seven quotients (IQ, EQ, MQ, SQ, TQ, AQ, PQ) and twelve skills that matter",
-    "Answer them on the Ranks tab to earn your rank and see the best ways to raise it"
+    "Your badge art: eight ranks from Non to Top 1%, on the Ranks tab, the climber card and all three distributions",
+    "Everyone ever has its own second names, from Inert to Absolute"
   ],
   "files": {
     "main.js": {
-      "size": 4849186,
-      "sha256": "d57c0fb176ae78f0ac4ac3d11983b1311a1ac09044d9e8b972523fca1b88f543"
+      "size": 4870438,
+      "sha256": "ddb2591259bb15970a0525c856bc68dfca04496dbedb246b6c0f1c564687d37c"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "f06ae591f12e7db9a22b2ce0690350fc4ab79c5a60cd58ca6ac94fb422024fcb"
+      "sha256": "18e94ed72f06ab692f0c3807c360183803f080dd19d6536123700fd23bc99e79"
     }
   }
 }
