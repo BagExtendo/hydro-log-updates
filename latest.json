@@ -1,15 +1,14 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Strong counts after 20 practice days and Mastered after 100. You can still claim any level, and both are shown",
-    "A one-time starting check, and a one-minute weekly check",
-    "Your mastery rank leads Your journey, with one best next step and its true gain"
+    "Your self progression emblems: eight new mastery ranks from Dependent to Legend, each with its own line",
+    "Your climber's glow and wings match the new emblems"
   ],
   "files": {
     "main.js": {
-      "size": 4907888,
-      "sha256": "a14b0920295fba5799f697068cb0204c34071f02bf032751c22d1f479d2d495b"
+      "size": 4911020,
+      "sha256": "bee2d7628bf34008673e736e334eaae69bf977cf3850aa713cc3b94a0d3b2d79"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "f53fca766429f463bb217b45e1d01a8782d169e6f44b59db9ec73cd502634969"
+      "sha256": "10812c7ec5f38706cb74fdcc08dea8ba4f6b9fcae58eaa3951b5a5304315b49e"
     }
   }
 }
