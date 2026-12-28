@@ -1,15 +1,15 @@
 {
-  "version": "0.34.0",
+  "version": "0.35.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your mastery rank has new emblems and names: Non, Bronze, Silver, Gold, Plat, Emerald, Diamond and Top 1%",
-    "Gold, Plat and Emerald have their own emblem for each step, 3 to 1, and the list of ranks shows every one",
-    "Scores and what you need for each rank have not changed"
+    "Your generation has new emblems and names: Non, Bronze, Silver, Gold, Plat, Emerald, Diamond and Top 1%",
+    "Gold, Plat and Emerald have three steps in Your generation, 3 to 1, each with its own emblem",
+    "What it takes to reach each rank has not changed"
   ],
   "files": {
     "main.js": {
-      "size": 4936724,
-      "sha256": "8bb84a9b82a1546cd0a982be6b09539b4fe58d85b55ab7847a13c93d6b813103"
+      "size": 4945752,
+      "sha256": "19f83318485dd2dd764c719c412fe47468942f87222603390e3cb304468526f6"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "dd90b86ff3139032cbdc19a96b6a0ae8ce22969e54db0d3619e201e8d0a055cc"
+      "sha256": "e8ac439f7f8f0b58e267c6b7d784943fed4b37fa9de5a293f1a559185c07fe7d"
     }
   }
 }
