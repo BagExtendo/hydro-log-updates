@@ -1,15 +1,15 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Import on the Workouts page: choose a photo, screenshot, PDF, Word, Excel, CSV or text file, and it becomes a workout with exercises, sets, reps and weight",
-    "You check and correct everything before it is saved, with your picture shown below to compare",
-    "Files are read on your device. The first picture downloads the reader once, about 5 MB"
+    "Strong counts after 20 practice days and Mastered after 100. You can still claim any level, and both are shown",
+    "A one-time starting check, and a one-minute weekly check",
+    "Your mastery rank leads Your journey, with one best next step and its true gain"
   ],
   "files": {
     "main.js": {
-      "size": 4895748,
-      "sha256": "f755136906b66890097902f455d9013f7a6c5fa6dbc49b2c6f921336c36ef0a6"
+      "size": 4907888,
+      "sha256": "a14b0920295fba5799f697068cb0204c34071f02bf032751c22d1f479d2d495b"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "8cc03c3f1599232def12011795653d175c7d3a094f5fcb75e5f51aff636e1371"
+      "sha256": "f53fca766429f463bb217b45e1d01a8782d169e6f44b59db9ec73cd502634969"
     }
   }
 }
