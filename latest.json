@@ -1,14 +1,14 @@
 {
-  "version": "0.27.0",
+  "version": "0.28.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Three distributions: your generation, the world today, and everyone who was ever born",
-    "Each one gives you its own rank, with the sources listed under the chart"
+    "Your rank now comes from mastery: seven quotients (IQ, EQ, MQ, SQ, TQ, AQ, PQ) and twelve skills that matter",
+    "Answer them on the Ranks tab to earn your rank and see the best ways to raise it"
   ],
   "files": {
     "main.js": {
-      "size": 4843382,
-      "sha256": "7ecdaf9dac79e821b20bbdaf289f03f67225f9ae7473d2b2f18c607ea2bf186b"
+      "size": 4849186,
+      "sha256": "d57c0fb176ae78f0ac4ac3d11983b1311a1ac09044d9e8b972523fca1b88f543"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "f7fe0f032682eee597be05f9e634075586003d24b21337997954054ee99bf4fe"
+      "sha256": "f06ae591f12e7db9a22b2ce0690350fc4ab79c5a60cd58ca6ac94fb422024fcb"
     }
   }
 }
