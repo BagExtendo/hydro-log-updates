@@ -1,15 +1,14 @@
 {
-  "version": "0.37.0",
+  "version": "0.38.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Everyone ever has new All Existence emblems",
-    "Gold, Plat and Emerald have three steps in Everyone ever, 3 to 1. Plat 1 uses the Plat 2 emblem for now",
-    "What it takes to reach each rank has not changed"
+    "Your generation has a new “Compare to…” menu: see where your answers would place you among Baby Boomers, Gen X, Millennials or Gen Z",
+    "It shows up to three of your biggest gaps and how many surveys it used. It is an estimate, and your own rank does not change"
   ],
   "files": {
     "main.js": {
-      "size": 4885232,
-      "sha256": "f11cbb2536ba2670c3f1becd326214146d4b65db86f91fb0f704489075bdbc4d"
+      "size": 4886944,
+      "sha256": "d75b18525136ef678f6e9afa60160274f8f296f851d27e95a339fa95750f6bd6"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "aef03061859727f75804abe299664e262369c92c35d8d9a008ec6562e9ff315d"
+      "sha256": "43760ffeb88ec7f313e75b5d047e5621e2c1c354c92c7aa719450c0ac66a30df"
     }
   }
 }
