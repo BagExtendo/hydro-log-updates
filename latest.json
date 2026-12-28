@@ -1,14 +1,15 @@
 {
-  "version": "0.38.0",
+  "version": "0.39.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your generation has a new “Compare to…” menu: see where your answers would place you among Baby Boomers, Gen X, Millennials or Gen Z",
-    "It shows up to three of your biggest gaps and how many surveys it used. It is an estimate, and your own rank does not change"
+    "Good now counts after 10 practice days, next to Strong after 20 and Mastered after 100. You can still claim any level, but your score can go down until the practice is there",
+    "Ranks and Skills show the level you claim and the level that counts",
+    "A small note appears when you have claimed Good or higher for 60 days with fewer than 4 practice days. The weekly check highlights those claims, with one button to lower them"
   ],
   "files": {
     "main.js": {
-      "size": 4886944,
-      "sha256": "d75b18525136ef678f6e9afa60160274f8f296f851d27e95a339fa95750f6bd6"
+      "size": 4889656,
+      "sha256": "d74e5f9fe4fae5f7f5043a4f936b1780d8865d294cf68b8f26adb61983842394"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "43760ffeb88ec7f313e75b5d047e5621e2c1c354c92c7aa719450c0ac66a30df"
+      "sha256": "44667e9441187d034e063758bb2d41ad0ca2ff44626e34468f5cf3db05609b30"
     }
   }
 }
