@@ -1,15 +1,15 @@
 {
-  "version": "0.25.0",
+  "version": "0.26.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your journey now has five tabs: Game, Metrics, Ranks, Distribution and Skills",
-    "Equip up to five skills of your own, log practice, level up, and unequip one to learn another",
-    "Sleep, Physical, Personal growth and Money are core skills and metrics that are always on"
+    "The mountain is now an interactive map: worlds, mountains, and one stage for each goal",
+    "Big steps are levels to conquer, small steps get you there, and goals without steps get a suggested plan",
+    "Every XP you earn walks your climber up the trail, and skills earn XP too"
   ],
   "files": {
     "main.js": {
-      "size": 4821894,
-      "sha256": "dc89b658a0efae346d87a71b858b630b4fc018e94bae86c96bf9703bd3e47a37"
+      "size": 4838678,
+      "sha256": "9f4f0fc0cc700e561f3be080f16ac9a3f5f3396220360f2c4dd0783f152a1870"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "9f2979ce9d98a89098dcc90e4b3d157ddaacef1a10b1bfd6121a8d7264dda33c"
+      "sha256": "983549514089a8b9abc5c4c2ed9bb70467f438a577f86943d9365b3a1a6e999d"
     }
   }
 }
