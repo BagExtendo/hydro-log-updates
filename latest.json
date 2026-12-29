@@ -1,17 +1,17 @@
 {
-  "version": "0.43.0",
+  "version": "0.44.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your journal and reviews, your weekly, monthly and yearly goals, and how steady you are now add up to 10 points to Self Progression",
-    "Steady weeks are worth more than one busy one. A quiet week adds less and takes nothing else away",
-    "“Steady work” under “What builds this rank” shows what each part adds. Ranks, Metrics and Goals show it in one small line",
-    "Skills, quotients and practice days work as before, and Top 1% can only be reached with them",
-    "The rows for monthly goals are a normal height again"
+    "Weekly, monthly and yearly goals now move your climber by themselves. A weekly goal is a small step, a monthly one bigger and a yearly one the biggest",
+    "Gates open by themselves when their level is finished, so there is nothing to claim on the map. They still open only when the step is done",
+    "Levels you had finished but not claimed count now, with their usual 50 XP each, so your XP level may go up once",
+    "Untick something and the gate closes again, and its XP goes away",
+    "When a goal moved your climber, they walk to the new place the next time you open Game"
   ],
   "files": {
     "main.js": {
-      "size": 4752605,
-      "sha256": "c99970faf2dd610236a17810a367090f6c52d0c270c13963dc7eaa12642b75c3"
+      "size": 4755137,
+      "sha256": "65c2a248820118deeed58540d4cd52801c7fb0b6c02df81067e02d5a1e324785"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "7c6b30365c35e78e3ec0aec851057769bd08749eefc24a9e22047cb91e522b6e"
+      "sha256": "eeec2cf550c104af83b5aaa787e54eb46617dfec5df95bb393c59fd4f20c1f32"
     }
   }
 }
