@@ -1,16 +1,17 @@
 {
-  "version": "0.40.0",
+  "version": "0.41.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Your journey now opens on a living mountain scene: wind, snow, drifting clouds, sunlight, and one glass panel with your Self Progression rank",
-    "A two second entrance: the mountain appears first, then the glass, then your rank. With reduced motion on it is a short fade",
-    "Generational, Global and All-time sit quietly at the side as estimates. Press one to see more",
-    "Everything that builds your rank, with practice days and the weekly check, opens under “What builds this rank”"
+    "Game, Metrics, Distribution and Skills now sit in the same living mountain as Ranks, and the scene keeps running when you switch between them",
+    "Game: your goals are a trail up the mountain itself, with one climber on it. Your rank and next step sit in a small glass panel",
+    "Metrics: rank, score, quotients and skills in one glass panel, with practice days and XP at the side. The charts are under “More of your progress”",
+    "Skills: the skill that matters most comes first, and each one shows the level you claim, the level that counts and its practice days",
+    "Distribution: the three estimates together, with one glass panel for the crowd you pick"
   ],
   "files": {
     "main.js": {
-      "size": 4737984,
-      "sha256": "63d55e90efcd639b1e7a95fb8e094eab38f48e145432e27aaae52cbb92f473d8"
+      "size": 4748112,
+      "sha256": "60d1a99eae7335373db85da867767fa62639a53c649e68d3793e862c2f9acb3d"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "ee4e7910944c4af5b6548068bd00bfd0426e2ab8440ff02c649464a459cdde13"
+      "sha256": "8663b081b57a4796fb132d6c1e30a89814dbd48ca866f9be2a9e577c303504c7"
     }
   }
 }
