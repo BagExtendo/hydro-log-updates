@@ -1,17 +1,16 @@
 {
-  "version": "0.41.0",
+  "version": "0.42.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Game, Metrics, Distribution and Skills now sit in the same living mountain as Ranks, and the scene keeps running when you switch between them",
-    "Game: your goals are a trail up the mountain itself, with one climber on it. Your rank and next step sit in a small glass panel",
-    "Metrics: rank, score, quotients and skills in one glass panel, with practice days and XP at the side. The charts are under “More of your progress”",
-    "Skills: the skill that matters most comes first, and each one shows the level you claim, the level that counts and its practice days",
-    "Distribution: the three estimates together, with one glass panel for the crowd you pick"
+    "Ranks now shows the four systems in order: Self Progression in the middle, then Generational, then Global and All-time",
+    "Generational is larger, says “vs your generation”, and opens in place with a small “Compare to…”",
+    "Self Progression stays in full view when you open another rank",
+    "A small line shows the score you claim while some levels wait for practice days"
   ],
   "files": {
     "main.js": {
-      "size": 4748112,
-      "sha256": "60d1a99eae7335373db85da867767fa62639a53c649e68d3793e862c2f9acb3d"
+      "size": 4748887,
+      "sha256": "dd3aa7df525497eebc99ceddd0ae022ee1620890956d3350085f2448ad043932"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "8663b081b57a4796fb132d6c1e30a89814dbd48ca866f9be2a9e577c303504c7"
+      "sha256": "00a4a9b5ee55b69c9a4492749c8b40b8d11eff31719097790948180928034b21"
     }
   }
 }
