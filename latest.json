@@ -1,16 +1,17 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Ranks now shows the four systems in order: Self Progression in the middle, then Generational, then Global and All-time",
-    "Generational is larger, says “vs your generation”, and opens in place with a small “Compare to…”",
-    "Self Progression stays in full view when you open another rank",
-    "A small line shows the score you claim while some levels wait for practice days"
+    "Your journal and reviews, your weekly, monthly and yearly goals, and how steady you are now add up to 10 points to Self Progression",
+    "Steady weeks are worth more than one busy one. A quiet week adds less and takes nothing else away",
+    "“Steady work” under “What builds this rank” shows what each part adds. Ranks, Metrics and Goals show it in one small line",
+    "Skills, quotients and practice days work as before, and Top 1% can only be reached with them",
+    "The rows for monthly goals are a normal height again"
   ],
   "files": {
     "main.js": {
-      "size": 4748887,
-      "sha256": "dd3aa7df525497eebc99ceddd0ae022ee1620890956d3350085f2448ad043932"
+      "size": 4752605,
+      "sha256": "c99970faf2dd610236a17810a367090f6c52d0c270c13963dc7eaa12642b75c3"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "00a4a9b5ee55b69c9a4492749c8b40b8d11eff31719097790948180928034b21"
+      "sha256": "7c6b30365c35e78e3ec0aec851057769bd08749eefc24a9e22047cb91e522b6e"
     }
   }
 }
