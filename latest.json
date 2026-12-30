@@ -1,16 +1,15 @@
 {
-  "version": "0.50.0",
+  "version": "0.51.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Give each weekly goal an importance with one tap: Low, Medium or High",
-    "Your week is now scored out of 10. The app splits the 10 points by importance, and each goal earns its part as you make progress",
-    "The same score shows in the menu, on the phone bar, in the week review and in Self Progression",
-    "Rewards unlock as before, and monthly goals are scored as before"
+    "\"Yearly goals\" is now \"Goals\", with a Year tab and a Month tab.",
+    "The weekly goals at the top of the menu are called \"Weekly goals\" and stand on their own page.",
+    "On the Month tab you can link a goal to a yearly goal, remove a goal with Undo, and look back at earlier months."
   ],
   "files": {
     "main.js": {
-      "size": 4779629,
-      "sha256": "ca1975f76a4fb191a33178ae26ebf236b2ebbd1a0203aa536d8721d92f5fc1e2"
+      "size": 4780850,
+      "sha256": "06a7eadd209295aa115af73c3a3991d71889181880d55ecb627d47c86bb66207"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "26f7c9766a2fd2d25e43bf9eb2292a4a361974767fbb5ed31986f9d7a5b7175d"
+      "sha256": "414967dfbf5627f2bd996229baa83ab3cb9fff1a3bab8710c526a3371c3af03f"
     }
   }
 }
