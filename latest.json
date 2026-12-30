@@ -1,17 +1,13 @@
 {
-  "version": "0.46.0",
+  "version": "0.47.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Goals now has two tabs, Weekly and Monthly, in the same mountain scene",
-    "Give a week or a month its own name, and give every goal its own reward. The reward unlocks when that goal is complete",
-    "Monthly goals have steps too, and next month can be set in the last three days of this one",
-    "The start and end animations now cover months, and show the name and the rewards you earned",
-    "Your yearly goals are where they were, now under the name Yearly goals"
+    "When a week or month ends with many rewards, the Continue button now always stays in view"
   ],
   "files": {
     "main.js": {
-      "size": 4772419,
-      "sha256": "da7fc6a8c635feed0e4d3acd050f6d3186754b7197af332101ceffdbbbd7116d"
+      "size": 4772594,
+      "sha256": "685e65f58e3c248637656dd721493e7874c78d5f88010ab25a19239d98df1684"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +15,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "029adfa6f5b9e71b2ddb35f20f18aa8ca4a2b222c4f01f09358883e7ece78542"
+      "sha256": "9aaab2cb6093c440a45b85fc410e02f4aacace2b804978452b49178a6c5f964c"
     }
   }
 }
