@@ -1,17 +1,17 @@
 {
-  "version": "0.45.0",
+  "version": "0.46.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Weekly Goals is a new page in the mountain scene. Set three to five goals and a reward you choose yourself",
-    "Your goals and reward stay in view on every page: in the menu on a computer, in the bottom bar on a phone",
-    "Tap the ridge under a goal to mark partial progress. The reward unlocks when every goal is complete",
-    "A short, calm animation opens each new week, and another closes it",
-    "You can carry over what last week left unfinished"
+    "Goals now has two tabs, Weekly and Monthly, in the same mountain scene",
+    "Give a week or a month its own name, and give every goal its own reward. The reward unlocks when that goal is complete",
+    "Monthly goals have steps too, and next month can be set in the last three days of this one",
+    "The start and end animations now cover months, and show the name and the rewards you earned",
+    "Your yearly goals are where they were, now under the name Yearly goals"
   ],
   "files": {
     "main.js": {
-      "size": 4768725,
-      "sha256": "390e7baf3427d8b73a5fcba70cb5a66aa49292cbf041f18edf3239f79eaaa09f"
+      "size": 4772419,
+      "sha256": "da7fc6a8c635feed0e4d3acd050f6d3186754b7197af332101ceffdbbbd7116d"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "3e310c06741b2c8c1790966554c9f945febc4242afb9893822746d43f9bd5f6c"
+      "sha256": "029adfa6f5b9e71b2ddb35f20f18aa8ca4a2b222c4f01f09358883e7ece78542"
     }
   }
 }
