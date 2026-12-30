@@ -1,16 +1,16 @@
 {
-  "version": "0.48.0",
+  "version": "0.49.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Score every weekly and monthly goal out of 10, and see the running total",
-    "Choose how many points unlock a reward, from 7 to 10. Each goal unlocks its own reward",
-    "When a week ends, Hydro log leads you to a review: give your final points, see your results, then start new weekly goals",
-    "Goals you already have keep everything. Complete goals show 10 points and steps show as points"
+    "Keep one short reminder in view: a small card at the bottom left of the menu, on every page",
+    "Tap the card to write or change it, up to 36 characters. It stays until you change it",
+    "On a phone it is the top line of the bar at the bottom",
+    "Menu rows no longer show through the cards they scroll under"
   ],
   "files": {
     "main.js": {
-      "size": 4775489,
-      "sha256": "0ae82d33f5f96790dc5a835af6dff4eb07772fcbefe03ba61ef94a33663de3e7"
+      "size": 4778053,
+      "sha256": "062ebcbc6fdf1a1ebb0c6cd057366c512fdd63d680ff567997752edc79e39678"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "2ae84f1efdee1327f93759e916076addd0c87836700fc048f064d61b28a35d00"
+      "sha256": "90270efb61b6d41edca11d1056ad8bd343822dc485808ff0ed3e44390746e16d"
     }
   }
 }
