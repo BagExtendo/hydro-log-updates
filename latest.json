@@ -1,15 +1,15 @@
 {
-  "version": "0.51.0",
+  "version": "0.52.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "\"Yearly goals\" is now \"Goals\", with a Year tab and a Month tab.",
-    "The weekly goals at the top of the menu are called \"Weekly goals\" and stand on their own page.",
-    "On the Month tab you can link a goal to a yearly goal, remove a goal with Undo, and look back at earlier months."
+    "The first time you open Hydro log after a week ends, a summary of that week opens before anything else.",
+    "\"Start my week\" or \"Open weekly review\" takes you on. Until then it comes back at every opening.",
+    "Journal, Weekly has \"See last week's summary\" to look at it again."
   ],
   "files": {
     "main.js": {
-      "size": 4780850,
-      "sha256": "06a7eadd209295aa115af73c3a3991d71889181880d55ecb627d47c86bb66207"
+      "size": 4787033,
+      "sha256": "4d699a99836efc9b741ed0cfa861cd7e413a7f9162b61184e7a89e751d9cd63c"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "414967dfbf5627f2bd996229baa83ab3cb9fff1a3bab8710c526a3371c3af03f"
+      "sha256": "394c134a070e103d50f8469bde25bec11810c0dbb2c1ef53eaba2b6b855ac429"
     }
   }
 }
