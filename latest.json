@@ -1,13 +1,16 @@
 {
-  "version": "0.47.0",
+  "version": "0.48.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "When a week or month ends with many rewards, the Continue button now always stays in view"
+    "Score every weekly and monthly goal out of 10, and see the running total",
+    "Choose how many points unlock a reward, from 7 to 10. Each goal unlocks its own reward",
+    "When a week ends, Hydro log leads you to a review: give your final points, see your results, then start new weekly goals",
+    "Goals you already have keep everything. Complete goals show 10 points and steps show as points"
   ],
   "files": {
     "main.js": {
-      "size": 4772594,
-      "sha256": "685e65f58e3c248637656dd721493e7874c78d5f88010ab25a19239d98df1684"
+      "size": 4775489,
+      "sha256": "0ae82d33f5f96790dc5a835af6dff4eb07772fcbefe03ba61ef94a33663de3e7"
     },
     "styles.css": {
       "size": 1161,
@@ -15,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "9aaab2cb6093c440a45b85fc410e02f4aacace2b804978452b49178a6c5f964c"
+      "sha256": "2ae84f1efdee1327f93759e916076addd0c87836700fc048f064d61b28a35d00"
     }
   }
 }
