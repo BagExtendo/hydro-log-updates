@@ -1,16 +1,15 @@
 {
-  "version": "0.64.0",
+  "version": "0.65.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "The share card: a picture of your month in workouts, in three styles: Number, Stat sheet and Calendar. It is saved in Photos/Hydro log, and Show weights can be switched off.",
-    "Session goals for each week and month, suggested from your plans until you set them. Tap a goal line to change them.",
-    "Month in workouts and Summaries on the Workouts page, with a note for each in Workouts/Summaries.",
-    "The end-of-week summary and the weekly review show your workout goal."
+    "Smooth motion on every page: the old page fades away, the new one builds in, and lists come in one after another.",
+    "Checks pop and draw in, rows slide to their new place, and popups open with a small spring.",
+    "New Motion setting in Customize: Full, Reduced or Off, kept on each device."
   ],
   "files": {
     "main.js": {
-      "size": 4820107,
-      "sha256": "ee454f8066ee4cfdc1b9c9f31e3d042a72cd1ba8919f9e5aee7baa886f81ca53"
+      "size": 4832866,
+      "sha256": "a2de2b21c871cf670b6e19202fc13994ef9d8bd1e95c9350165300c6217f9f02"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "39ce5204b8acd215adecfb0c4d287b05b1945b5da37c328339997aba31b85a2f"
+      "sha256": "1e9f764f70af07e007c936422eae7c93ce0c9ded063823dd2d0e84c3c7f21d1f"
     }
   }
 }
