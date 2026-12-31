@@ -1,17 +1,16 @@
 {
-  "version": "0.63.0",
+  "version": "0.64.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "The Schedule page is redesigned: one row of controls, a slim week strip, and a day timeline with real cards. Blocks at the same time sit side by side, and habits have their own lane.",
-    "Edit schedule lists all your repeating blocks. Change times, titles and days in the list, open a block for the rest, then save for all days or from today on.",
-    "Any block can have a description and links. Meeting links get Join meeting, also on Home from 10 minutes before the start.",
-    "Tap an empty time to add a block. Drag to move it, or drag the bottom edge to make it longer. Repeating blocks ask which days.",
-    "New Week and Month views, shortcuts on a computer (press ? to see them), and a new layout on the phone."
+    "The share card: a picture of your month in workouts, in three styles: Number, Stat sheet and Calendar. It is saved in Photos/Hydro log, and Show weights can be switched off.",
+    "Session goals for each week and month, suggested from your plans until you set them. Tap a goal line to change them.",
+    "Month in workouts and Summaries on the Workouts page, with a note for each in Workouts/Summaries.",
+    "The end-of-week summary and the weekly review show your workout goal."
   ],
   "files": {
     "main.js": {
-      "size": 4796959,
-      "sha256": "c440cb529d88c98b012654901d81e3dbaf0930e257b89aabef3e6204f66f0930"
+      "size": 4820107,
+      "sha256": "ee454f8066ee4cfdc1b9c9f31e3d042a72cd1ba8919f9e5aee7baa886f81ca53"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "678139c849419e7beecd4ad7a9dc53a51f83bed9d29c1787cb467bc724a92783"
+      "sha256": "39ce5204b8acd215adecfb0c4d287b05b1945b5da37c328339997aba31b85a2f"
     }
   }
 }
