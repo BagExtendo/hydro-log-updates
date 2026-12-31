@@ -1,15 +1,16 @@
 {
-  "version": "0.55.0",
+  "version": "0.56.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Workouts have a large live clock with Pause and Resume. It stays right after a reload or with the phone locked, and Finish shows the time and lets you change it.",
-    "Log weight and reps set by set with − and +, see what you did last time, and get a New best badge. The manual log and past workouts use the same editor.",
-    "A workout calendar with your streak, planned days, month totals and every day's workouts."
+    "The Library is now a digital library: upload a PDF, EPUB, TXT or MD book and read it inside Hydro log, starting where you left off.",
+    "Tag each book Physical, Online, Want to buy, Not available online or Limited copies, and filter your shelves by them. Bought moves a book off the To buy shelf.",
+    "Every book has its own page: reading tracker, bookmarks, links, a notes page with / blocks and @ links, and a gallery of your notes and quotes.",
+    "While you read, select words to highlight them or send them to your notes. The page badge on a quote takes you back to it."
   ],
   "files": {
     "main.js": {
-      "size": 4811297,
-      "sha256": "c2148cf3afd27fe15d213b5153647c2a459df7473e6b3870695a7e5d0a774acc"
+      "size": 4862452,
+      "sha256": "845f1454aa9be150ec629509afb23cfd0bd10c5be919d69f805dd65b44583901"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "a289b6b184e3b797814603b6ac482143ebb66b79f1fec51cdf3c8fb58b3c9206"
+      "sha256": "2e0fa2c8e6c4cc76299856609c020a2b87dee231a611921ebb29e7a2eb395ecd"
     }
   }
 }
