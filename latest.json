@@ -1,17 +1,17 @@
 {
-  "version": "0.62.0",
+  "version": "0.63.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Connect Claude, at the bottom of the menu, sets up two things: a Claude chat inside Hydro log with your own API key, and the Claude Desktop app on your computer. Nothing to copy or edit by hand.",
-    "In the chat, Claude can plan your day, sum up your week and suggest changes. Nothing is saved until you press Apply, and Undo takes it back.",
-    "With Claude Desktop connected, you can ask the Claude app about your planner and have it add to it. Hydro log shows what was added, with Undo.",
-    "Once connected, the button becomes a small round one. Click it to see what is on, and click it again to disconnect.",
-    "What Claude can see is up to you. The journal is off until you turn it on. Your key stays on this device."
+    "The Schedule page is redesigned: one row of controls, a slim week strip, and a day timeline with real cards. Blocks at the same time sit side by side, and habits have their own lane.",
+    "Edit schedule lists all your repeating blocks. Change times, titles and days in the list, open a block for the rest, then save for all days or from today on.",
+    "Any block can have a description and links. Meeting links get Join meeting, also on Home from 10 minutes before the start.",
+    "Tap an empty time to add a block. Drag to move it, or drag the bottom edge to make it longer. Repeating blocks ask which days.",
+    "New Week and Month views, shortcuts on a computer (press ? to see them), and a new layout on the phone."
   ],
   "files": {
     "main.js": {
-      "size": 4765727,
-      "sha256": "3795ef4307f4d6bd66d725bbab30ee0dedc5892d4fafc958603c36e7f55b951c"
+      "size": 4796959,
+      "sha256": "c440cb529d88c98b012654901d81e3dbaf0930e257b89aabef3e6204f66f0930"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "ef90594b83984e16b3f9b42298f774ceee544e85ae25ac669062b396b1581f53"
+      "sha256": "678139c849419e7beecd4ad7a9dc53a51f83bed9d29c1787cb467bc724a92783"
     }
   }
 }
