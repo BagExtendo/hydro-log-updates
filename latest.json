@@ -1,15 +1,15 @@
 {
-  "version": "0.54.0",
+  "version": "0.55.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Edit your schedule from anywhere it shows: Home, the day, week and month, Up next, and events that slipped. Tap a block, then change its title, time, repeat, description or steps.",
-    "Every block can have a description, with several lines.",
-    "Add a block from Home, from a day of the week view, or under the month."
+    "Workouts have a large live clock with Pause and Resume. It stays right after a reload or with the phone locked, and Finish shows the time and lets you change it.",
+    "Log weight and reps set by set with − and +, see what you did last time, and get a New best badge. The manual log and past workouts use the same editor.",
+    "A workout calendar with your streak, planned days, month totals and every day's workouts."
   ],
   "files": {
     "main.js": {
-      "size": 4800727,
-      "sha256": "6730b9b61a022b6644664cb7e33f34953f873363ce23c5de5d5a374c720c0558"
+      "size": 4811297,
+      "sha256": "c2148cf3afd27fe15d213b5153647c2a459df7473e6b3870695a7e5d0a774acc"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "c36bc9afdb3eb6a91276ca738390b32918c995b5122c6e5d1e635ddfea55e0e0"
+      "sha256": "a289b6b184e3b797814603b6ac482143ebb66b79f1fec51cdf3c8fb58b3c9206"
     }
   }
 }
