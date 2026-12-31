@@ -1,23 +1,24 @@
 {
-  "version": "0.65.0",
+  "version": "0.66.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Smooth motion on every page: the old page fades away, the new one builds in, and lists come in one after another.",
-    "Checks pop and draw in, rows slide to their new place, and popups open with a small spring.",
-    "New Motion setting in Customize: Full, Reduced or Off, kept on each device."
+    "Eight new scene themes: Ember Summit, Aurora Fjord, Abyss, Sakura Dusk, Dune, Neon Rain, Arctic Dawn (light) and Nebula. Each colors every page, the popups and the share card.",
+    "New theme picker in Customize: see each theme on small previews, try it on the whole dashboard, then Apply or Cancel.",
+    "Mix your own: the light color, your own picture, video or plain color behind the page, dim and blur, and a different theme for morning, afternoon and night.",
+    "The earlier styles and glass colors are retired. If you used one, you now see Ember Summit until you pick a theme."
   ],
   "files": {
     "main.js": {
-      "size": 4832866,
-      "sha256": "a2de2b21c871cf670b6e19202fc13994ef9d8bd1e95c9350165300c6217f9f02"
+      "size": 4886093,
+      "sha256": "5751dbf385529769e668a57b2a93cb57cabe5cb84ed997be7e52b2a32c06c75f"
     },
     "styles.css": {
       "size": 1161,
-      "sha256": "0804e305d43c4251bd1347a9a8e497bec410c6c340205b669e0d433c9d6e0137"
+      "sha256": "d480afe6c61ba54f8f4a0e4a4680e04455825e1fc0725eecb7ab15bf156b12d8"
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "1e9f764f70af07e007c936422eae7c93ce0c9ded063823dd2d0e84c3c7f21d1f"
+      "sha256": "306a4dc3aa52c5d2b5b208e2c3f2240ed5718e1050c350314e291edae60925bc"
     }
   }
 }
