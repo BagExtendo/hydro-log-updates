@@ -1,17 +1,17 @@
 {
-  "version": "0.61.0",
+  "version": "0.62.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Cardio exercises: log time, distance and intensity instead of sets, with their own big timer in a live workout. The app guesses cardio from the name, and you can switch it.",
-    "Workout cards are all one size. Long lists scroll inside the card, and each card opens and closes. Collapse all and Expand all are above them.",
-    "Collapse folds Your workouts into a slim bar with today's workouts, so the calendar moves up.",
-    "Exercises are one line each. In a live workout, a finished one closes with a check and the next one opens.",
-    "Cardio shows in the calendar, totals, bests, the Workouts note and the workout import."
+    "Connect Claude, at the bottom of the menu, sets up two things: a Claude chat inside Hydro log with your own API key, and the Claude Desktop app on your computer. Nothing to copy or edit by hand.",
+    "In the chat, Claude can plan your day, sum up your week and suggest changes. Nothing is saved until you press Apply, and Undo takes it back.",
+    "With Claude Desktop connected, you can ask the Claude app about your planner and have it add to it. Hydro log shows what was added, with Undo.",
+    "Once connected, the button becomes a small round one. Click it to see what is on, and click it again to disconnect.",
+    "What Claude can see is up to you. The journal is off until you turn it on. Your key stays on this device."
   ],
   "files": {
     "main.js": {
-      "size": 4715613,
-      "sha256": "3436f31a45fbbc9944fc2fd7fe56f4569af35fc4f242fbd105e9fa7987fd6148"
+      "size": 4765727,
+      "sha256": "3795ef4307f4d6bd66d725bbab30ee0dedc5892d4fafc958603c36e7f55b951c"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "25ef6015a8fd4656a0633f03aca5240ed3c91cc10655ef0340413498c7719386"
+      "sha256": "ef90594b83984e16b3f9b42298f774ceee544e85ae25ac669062b396b1581f53"
     }
   }
 }
