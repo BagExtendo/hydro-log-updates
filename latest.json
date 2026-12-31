@@ -1,16 +1,17 @@
 {
-  "version": "0.66.0",
+  "version": "0.67.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Eight new scene themes: Ember Summit, Aurora Fjord, Abyss, Sakura Dusk, Dune, Neon Rain, Arctic Dawn (light) and Nebula. Each colors every page, the popups and the share card.",
-    "New theme picker in Customize: see each theme on small previews, try it on the whole dashboard, then Apply or Cancel.",
-    "Mix your own: the light color, your own picture, video or plain color behind the page, dim and blur, and a different theme for morning, afternoon and night.",
-    "The earlier styles and glass colors are retired. If you used one, you now see Ember Summit until you pick a theme."
+    "A new Home that leaves the upper part of the page open, so your scene has room: greeting, a large day ring, what is next and the book you are reading.",
+    "Schedule, Workout, Water, Habits and Weekly goals are now small cards low on the page. Tap one to open its full list with every tick and button. To-dos, More for today, Overdue and affirmations open from the buttons above them.",
+    "The days of the week run along the bottom. Tap one to open its schedule.",
+    "Type your day in one sentence, like \"gym at 6 pm, call Mom\": parts with a time go on the schedule, the rest become to-dos, with Undo.",
+    "Fixed: the Day started card in the menu no longer cuts off its text."
   ],
   "files": {
     "main.js": {
-      "size": 4886093,
-      "sha256": "5751dbf385529769e668a57b2a93cb57cabe5cb84ed997be7e52b2a32c06c75f"
+      "size": 4896088,
+      "sha256": "216d12b5bbde5d385d1c2336fec6c3310c61f1349c05085627b9ac399c4cc3ec"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "306a4dc3aa52c5d2b5b208e2c3f2240ed5718e1050c350314e291edae60925bc"
+      "sha256": "ab5b9d38c244de551dc7fe5157275a55080f856b44694a755939a9dbd0acd201"
     }
   }
 }
