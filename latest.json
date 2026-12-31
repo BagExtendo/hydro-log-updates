@@ -1,15 +1,15 @@
 {
-  "version": "0.52.0",
+  "version": "0.53.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "The first time you open Hydro log after a week ends, a summary of that week opens before anything else.",
-    "\"Start my week\" or \"Open weekly review\" takes you on. Until then it comes back at every opening.",
-    "Journal, Weekly has \"See last week's summary\" to look at it again."
+    "Tap any block on your schedule to open it and see its steps, on Home and on the Schedule page. Tick them one by one: the block shows \"2 of 4\" and is done when every step is done.",
+    "Add steps to any block with \"Add details\": events, repeating daily blocks, habits and to-dos. You can rename, move and remove them there too.",
+    "For routines these are the routine's own steps, so the Routines page always matches."
   ],
   "files": {
     "main.js": {
-      "size": 4787033,
-      "sha256": "4d699a99836efc9b741ed0cfa861cd7e413a7f9162b61184e7a89e751d9cd63c"
+      "size": 4793748,
+      "sha256": "659285031219a4dfb4333b18490632b6b89c63bda2c055eb706a7b2ecba78f42"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +17,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "394c134a070e103d50f8469bde25bec11810c0dbb2c1ef53eaba2b6b855ac429"
+      "sha256": "cea5dca2af07ee53f4e09264f1b4f8327274d935a3f8f0e07e3bfba14c13c568"
     }
   }
 }
