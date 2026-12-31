@@ -1,14 +1,16 @@
 {
-  "version": "0.58.0",
+  "version": "0.59.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "+ Pin project now opens a list on the right with your projects in progress. Pick one and it becomes a district.",
-    "The empty plots no longer slip behind the menu when the whole world fits on screen."
+    "Import schedule, on the Schedule page: paste text, choose a file (.ics, .csv, .xlsx, .pdf, .docx, .md, .txt) or a photo, and check it as a timeline before anything is saved.",
+    "Pillars in [brackets] become tags, day headings like Weekdays or Mon/Wed/Fri set the days, and lines under a block become its steps.",
+    "Replace my repeating blocks ends the earlier ones yesterday and starts the new ones today. Add only adds. Nothing is deleted, and the last 5 imports have Undo.",
+    "The block editor can repeat a block on chosen days."
   ],
   "files": {
     "main.js": {
-      "size": 4922180,
-      "sha256": "a2b0e1bcc7f606140f104a88a3d4e9e4ce2c6d9be7664c194f97ed43f4859a92"
+      "size": 4947574,
+      "sha256": "44401d3a87d8f0bbac70a2769d7f9f500a8294d95bb497509c32c52d143e6a74"
     },
     "styles.css": {
       "size": 1161,
@@ -16,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "e54b52a56f06bbc93a91eb984bf84e5856b144860a7fba77c723054964b7cff9"
+      "sha256": "8cd0e258ee7708c26784f01ff8862becf2cfb4644188041972ac32509aed6f14"
     }
   }
 }
