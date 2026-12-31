@@ -1,16 +1,17 @@
 {
-  "version": "0.60.0",
+  "version": "0.61.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Avg time to finish: set your own time in minutes for each workout, or leave it empty. The card shows it after the name.",
-    "During the workout you see when you will be done, with pauses counted, and a calm amber note if you go over.",
-    "Finishing tells you how far under or over your time you were.",
-    "The plugin file is about 245 KB smaller, with nothing removed."
+    "Cardio exercises: log time, distance and intensity instead of sets, with their own big timer in a live workout. The app guesses cardio from the name, and you can switch it.",
+    "Workout cards are all one size. Long lists scroll inside the card, and each card opens and closes. Collapse all and Expand all are above them.",
+    "Collapse folds Your workouts into a slim bar with today's workouts, so the calendar moves up.",
+    "Exercises are one line each. In a live workout, a finished one closes with a check and the next one opens.",
+    "Cardio shows in the calendar, totals, bests, the Workouts note and the workout import."
   ],
   "files": {
     "main.js": {
-      "size": 4702785,
-      "sha256": "6bd5d2ebe0e6b98a2c90dc2485590ae79dac85dbe52e1c528731c1fcf5ce3a01"
+      "size": 4715613,
+      "sha256": "3436f31a45fbbc9944fc2fd7fe56f4569af35fc4f242fbd105e9fa7987fd6148"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "92241d2f037c7711e16afdcfb1890b630021df143c194e18b636e2ce510b7315"
+      "sha256": "25ef6015a8fd4656a0633f03aca5240ed3c91cc10655ef0340413498c7719386"
     }
   }
 }
