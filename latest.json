@@ -1,16 +1,14 @@
 {
-  "version": "0.57.0",
+  "version": "0.58.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Workstation is now a living world: pinned projects are floating districts, goals are buildings that grow, and every task is something you can see and tap.",
-    "Add a task from the world, a district, a goal or Quick add, and place it where you like. Tasks also show in To-dos and in the project.",
-    "Finish a task by tapping Complete, ticking it, or holding it. Undo is there for a few seconds, and Restore is in Today and Progress log.",
-    "Prefer plain lists? Press List. Lite world uses less movement on slower devices."
+    "+ Pin project now opens a list on the right with your projects in progress. Pick one and it becomes a district.",
+    "The empty plots no longer slip behind the menu when the whole world fits on screen."
   ],
   "files": {
     "main.js": {
-      "size": 4920944,
-      "sha256": "e704b4787e3b3ab3f40fab898b9e86727635d031a3c6b145ca0dfd534a28f273"
+      "size": 4922180,
+      "sha256": "a2b0e1bcc7f606140f104a88a3d4e9e4ce2c6d9be7664c194f97ed43f4859a92"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +16,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "863e298886a87f2eba61f7c7afd4c93382337d22b0987e1652973c775f8e798c"
+      "sha256": "e54b52a56f06bbc93a91eb984bf84e5856b144860a7fba77c723054964b7cff9"
     }
   }
 }
