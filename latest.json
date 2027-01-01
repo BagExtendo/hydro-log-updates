@@ -1,17 +1,16 @@
 {
-  "version": "0.72.0",
+  "version": "0.73.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Schedule opens on the whole week: all seven days on one screen. Fit week fits the hours to the page, Detailed gives them more room and scrolls. Your last choice is remembered.",
-    "A new bar at the top of Schedule adds, moves, skips, renames and removes: type \"gym Mon Wed Fri 5:30pm 1h\", \"move lunch to 1pm\" or \"skip gym tomorrow\". Press / or Cmd/Ctrl+K to reach it.",
-    "You always see what will happen before it does. Enter confirms, Esc cancels, and every change has Undo. Repeating blocks ask: just this day, this and following, or all.",
-    "\"Type your day in one sentence\" on Home now understands the same commands and shows the same preview.",
-    "On a phone, Week shows three days you can swipe, or the week as a list."
+    "Goals now opens with New Year's goals. Write up to ten goals for the year together, and give each one its own reward, which unlocks when you reach it.",
+    "Write a number, such as \"Read 24 books\" or \"Save $3,000\", and the goal counts up, by itself if you link a habit. Anything else uses milestones.",
+    "Bring over goals you have not finished with one tap. Their progress comes with them.",
+    "New Year's goals are part of your yearly goals, so they count for your rank and your mountain as before. Refine changes the list, and saving has Undo."
   ],
   "files": {
     "main.js": {
-      "size": 4149294,
-      "sha256": "6166442a9bef5d8fa31fbeb4c95e6913fb29735e0ce350b7ec0bfc56fece0e60"
+      "size": 4153022,
+      "sha256": "c06c04bc4a119047476ec8adb66b2384fc35a5ec060d2c30c1c836bf66716c57"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "93c203900c5ac211d2106cb5e9449f48d7e7d9e35725ea6179dd5b31aa8c9234"
+      "sha256": "0705935df8a2039b86f131cdbec9c6d54aac477990ea322cf386687c8c3ecef2"
     }
   }
 }
