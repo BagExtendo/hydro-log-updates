@@ -1,17 +1,16 @@
 {
-  "version": "0.67.0",
+  "version": "0.68.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "A new Home that leaves the upper part of the page open, so your scene has room: greeting, a large day ring, what is next and the book you are reading.",
-    "Schedule, Workout, Water, Habits and Weekly goals are now small cards low on the page. Tap one to open its full list with every tick and button. To-dos, More for today, Overdue and affirmations open from the buttons above them.",
-    "The days of the week run along the bottom. Tap one to open its schedule.",
-    "Type your day in one sentence, like \"gym at 6 pm, call Mom\": parts with a time go on the schedule, the rest become to-dos, with Undo.",
-    "Fixed: the Day started card in the menu no longer cuts off its text."
+    "New in Customize: Frames. Liquid glass, now on by default, gives every theme clear glass cards, pill buttons, a glass day ring and thicker glass popups.",
+    "Theme frames gives each theme its own drawn frames, from ember sparks to sea bubbles, cherry branches, neon tubes and ice.",
+    "Detail chooses between Full, with rich frames on popups, the day ring and the share card, and Light, thin everywhere.",
+    "In Lite mode, on a slow device or with a low battery you see plain glass. Your choice is kept."
   ],
   "files": {
     "main.js": {
-      "size": 4896088,
-      "sha256": "216d12b5bbde5d385d1c2336fec6c3310c61f1349c05085627b9ac399c4cc3ec"
+      "size": 4916299,
+      "sha256": "58f2cf93954fac733f01e42efac5853d7b465017a54b944b6eaf246317a691c9"
     },
     "styles.css": {
       "size": 1161,
@@ -19,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "ab5b9d38c244de551dc7fe5157275a55080f856b44694a755939a9dbd0acd201"
+      "sha256": "55b84b671ebf0694251f465c4540908a101eb356ca824f578247321217957f52"
     }
   }
 }
