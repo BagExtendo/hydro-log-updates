@@ -1,16 +1,13 @@
 {
-  "version": "0.68.0",
+  "version": "0.69.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "New in Customize: Frames. Liquid glass, now on by default, gives every theme clear glass cards, pill buttons, a glass day ring and thicker glass popups.",
-    "Theme frames gives each theme its own drawn frames, from ember sparks to sea bubbles, cherry branches, neon tubes and ice.",
-    "Detail chooses between Full, with rich frames on popups, the day ring and the share card, and Light, thin everywhere.",
-    "In Lite mode, on a slow device or with a low battery you see plain glass. Your choice is kept."
+    "Long panels, such as Edit on Money, now close smoothly instead of disappearing at once."
   ],
   "files": {
     "main.js": {
-      "size": 4916299,
-      "sha256": "58f2cf93954fac733f01e42efac5853d7b465017a54b944b6eaf246317a691c9"
+      "size": 4916378,
+      "sha256": "9029077f798ca914857bdc20713cc54ac81faed124dbbf83628d75206a9200cc"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +15,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "55b84b671ebf0694251f465c4540908a101eb356ca824f578247321217957f52"
+      "sha256": "3de1f4a40bf6f6e1e57991e8f1d34bb36da8f62a42d7f456f7e454b01b0fa64b"
     }
   }
 }
