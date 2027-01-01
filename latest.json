@@ -1,13 +1,16 @@
 {
-  "version": "0.69.0",
+  "version": "0.70.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Long panels, such as Edit on Money, now close smoothly instead of disappearing at once."
+    "Customize, Theme has a new row, My themes. Press + Create theme to make a theme from your own picture or a short clip, with a live preview of Home.",
+    "Hydro log finds the colors, chooses light or dark text and sets the glass so the cards can be read. You choose the focus point, a separate part for the phone, dim, blur, glow, frames and an effect.",
+    "Custom themes work with time of day, and can be edited, duplicated, renamed, removed and restored. Your files stay in your vault, in Files/Hydro log/Themes.",
+    "A background you had set before is now a custom theme."
   ],
   "files": {
     "main.js": {
-      "size": 4916378,
-      "sha256": "9029077f798ca914857bdc20713cc54ac81faed124dbbf83628d75206a9200cc"
+      "size": 4943733,
+      "sha256": "3199d9cee0a1c60e276812c16974af2d05875f460fa3d7888a742a0ebe0a98d9"
     },
     "styles.css": {
       "size": 1161,
@@ -15,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "3de1f4a40bf6f6e1e57991e8f1d34bb36da8f62a42d7f456f7e454b01b0fa64b"
+      "sha256": "8912ed15fb4b8e3b07b63ee32839d2e156580f315ff9824db2ad880e5d2bf4b1"
     }
   }
 }
