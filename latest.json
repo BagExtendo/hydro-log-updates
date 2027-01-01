@@ -1,18 +1,16 @@
 {
-  "version": "0.79.0",
+  "version": "0.80.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "“Start work session” replaces “Start focus” everywhere. Pick 15, 25, 45 or your own minutes, and press Enter for the last one you used.",
-    "It opens the focus screen right away, with no project page in between. Esc brings you back to where you were, at the same place.",
-    "Starting on another goal while a session runs asks whether to switch or keep the current one.",
-    "Click anywhere on an island to open it, not only its label. “+ Pin project” no longer jumps away when you press it.",
-    "Type “start” and a task's name in the quick add to start a session on it.",
-    "Hydro log now notices when Obsidian has a newer version than the one that is running, and looks for updates more often."
+    "The writing sheet in focus mode now follows the window: up to 1100 pixels wide, with the side panels getting a little narrower first. Pictures and text size follow.",
+    "Choose Narrow, Medium or Wide from the ⋯ button above the sheet, or drag its edges. Double-click an edge to go back to Wide.",
+    "Islands glow in your theme's color when you point at them, press them or reach them with Tab, and rise a little. Empty places glow more softly.",
+    "In a district, click a neighbouring island to go straight there."
   ],
   "files": {
     "main.js": {
-      "size": 4229544,
-      "sha256": "e1e2d6a3705da7b4f9e408e467945910893d84bc1e1f3bce760edcfe49c8ec62"
+      "size": 4234556,
+      "sha256": "8d80c3b8fb3baa122c519c2480ef0b3fd5f1cb3cc23c2a8d9ecc09bba90097d5"
     },
     "styles.css": {
       "size": 1161,
@@ -20,7 +18,7 @@
     },
     "manifest.json": {
       "size": 297,
-      "sha256": "8493cb8f61dfd4a9ad4d583d13bb0863b6144ab4f555e8d0e4679e01a164cdab"
+      "sha256": "bf2dd0ceccfcd33bc66943a5015bdf35983e0040a9caec100866a588ef3f6a21"
     }
   }
 }
