@@ -1,15 +1,16 @@
 {
-  "version": "0.74.0",
+  "version": "0.75.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Monthly goals now match your theme, like the Year tab: the same background, glass cards, colors and frames in every theme. The mountain scene no longer appears there.",
-    "Each month opens with a board showing how far along you are. Points are now simple bars you tap, and each goal keeps its reward and yearly goal beside it.",
-    "Your Journey and Weekly goals look the same as before, and nothing you saved has changed."
+    "The mountain now belongs to Journey only. Everything that showed it elsewhere follows your theme.",
+    "Weekly goals looks like the rest of Goals: a board for the week, glass cards and bars you tap. Importance, rewards and the review work as before.",
+    "The start and end of a week or month, and the summary of your week, now use your theme's colors, with a ring of light in place of the mountain trail.",
+    "Nothing you saved has changed."
   ],
   "files": {
     "main.js": {
-      "size": 4155834,
-      "sha256": "4f6b14fa8f086b33214675acd8175f8ff967d3df424d987372a121afdebd4aa6"
+      "size": 4149378,
+      "sha256": "ced5f9723b477b674d9dbe9970e98f473e50185438e975ec57b0fcc6c0f6330b"
     },
     "styles.css": {
       "size": 1161,
@@ -17,7 +18,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "6e9d6cd0f2b18e5a4a02bea6fddea1df9a6f6f04cac7a6e055c9d291ead7528d"
+      "sha256": "e0bcf9ab08381a5fa4f46cd907e7a186b440b6efc72b6d05447c9ec41f262a15"
     }
   }
 }
