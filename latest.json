@@ -1,16 +1,17 @@
 {
-  "version": "0.80.0",
+  "version": "0.81.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "The writing sheet in focus mode now follows the window: up to 1100 pixels wide, with the side panels getting a little narrower first. Pictures and text size follow.",
-    "Choose Narrow, Medium or Wide from the ⋯ button above the sheet, or drag its edges. Double-click an edge to go back to Wide.",
-    "Islands glow in your theme's color when you point at them, press them or reach them with Tab, and rise a little. Empty places glow more softly.",
-    "In a district, click a neighbouring island to go straight there."
+    "Goals can have stages. When a stage's tasks are done you see \"Stage complete\" and can add the next stage; progress continues from there and nothing is reset.",
+    "One bar, split into a part for each stage, in the goal panel, the focus screen, the project page, the goal lists and the label above a building.",
+    "Completed stages fold into one row you can open. History says when each stage was completed.",
+    "On the Workstation, each completed stage is a finished floor of the goal's building, with scaffolding above it for the next one.",
+    "Add several tasks at once: one per line, or \"Module 4–6 notes\" for three tasks."
   ],
   "files": {
     "main.js": {
-      "size": 4234556,
-      "sha256": "8d80c3b8fb3baa122c519c2480ef0b3fd5f1cb3cc23c2a8d9ecc09bba90097d5"
+      "size": 4240283,
+      "sha256": "44a298eac94d61e0911213a93b3c8aa818f7901b7a07523bf318136fede426ba"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 297,
-      "sha256": "bf2dd0ceccfcd33bc66943a5015bdf35983e0040a9caec100866a588ef3f6a21"
+      "sha256": "89c578b63e70b4ec3815ae509e21eb43a198e61d2a9accc77525a17a2f778f17"
     }
   }
 }
