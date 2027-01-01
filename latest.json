@@ -1,16 +1,17 @@
 {
-  "version": "0.70.0",
+  "version": "0.71.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Customize, Theme has a new row, My themes. Press + Create theme to make a theme from your own picture or a short clip, with a live preview of Home.",
-    "Hydro log finds the colors, chooses light or dark text and sets the glass so the cards can be read. You choose the focus point, a separate part for the phone, dim, blur, glow, frames and an effect.",
-    "Custom themes work with time of day, and can be edited, duplicated, renamed, removed and restored. Your files stay in your vault, in Files/Hydro log/Themes.",
-    "A background you had set before is now a custom theme."
+    "One workout is now one row. Plans at the same time, like a warm-up, Push day and a run, are shown as one session with its parts, in Schedule, Home, Habits and Workouts.",
+    "Check the whole session or one part. Habits like Workout and Run follow by themselves, and are counted once. You can choose the link of a habit in You.",
+    "An event like Gym can be merged into the workout, and two main workouts on one day get a short question. Nothing changes without your choice, and everything has Undo.",
+    "On the Workouts page, drag the parts into your order, and start them one after the other.",
+    "The app is 0.8 MB smaller."
   ],
   "files": {
     "main.js": {
-      "size": 4943733,
-      "sha256": "3199d9cee0a1c60e276812c16974af2d05875f460fa3d7888a742a0ebe0a98d9"
+      "size": 4125991,
+      "sha256": "5359b5f74dc0176d87986e206587202954384787df768b6fff38d724b1a9702d"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +19,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "8912ed15fb4b8e3b07b63ee32839d2e156580f315ff9824db2ad880e5d2bf4b1"
+      "sha256": "cdd2246a51096360204b442dc781374973a3ac26eb20a27a8e1e46345ad3f984"
     }
   }
 }
