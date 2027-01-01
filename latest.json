@@ -1,16 +1,19 @@
 {
-  "version": "0.75.0",
+  "version": "0.76.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "The mountain now belongs to Journey only. Everything that showed it elsewhere follows your theme.",
-    "Weekly goals looks like the rest of Goals: a board for the week, glass cards and bars you tap. Importance, rewards and the review work as before.",
-    "The start and end of a week or month, and the summary of your week, now use your theme's colors, with a ring of light in place of the mountain trail.",
-    "Nothing you saved has changed."
+    "New theme: Liquid Glass, slow violet silk behind clear glass. Choose it in Customize. It works with both kinds of frames.",
+    "Schedule has a new layout in every theme: a large headline, Today, Week and Month as one switch, and the whole week in one glass panel with today raised.",
+    "To-dos without a time have their own row at the top of each day. Tap one to check it, or drag it to a time.",
+    "Tap an empty slot and type right there. Enter adds 30 minutes, and the lower edge makes it longer.",
+    "Blocks lift while you drag them and leave a ghost behind. The type bar shows what it understood while you type.",
+    "On iPhone: 3 day and Week side by side, with the to-do row, tap to add and hold to drag.",
+    "Home in Liquid Glass: your whole day on a tall card, and Habits and To-dos as bars that open upward."
   ],
   "files": {
     "main.js": {
-      "size": 4149378,
-      "sha256": "ced5f9723b477b674d9dbe9970e98f473e50185438e975ec57b0fcc6c0f6330b"
+      "size": 4165326,
+      "sha256": "0c8c8be723d0aa58329c863e42bf6a01c051e8c1760c6e76c25f3d9bcc8ad867"
     },
     "styles.css": {
       "size": 1161,
@@ -18,7 +21,7 @@
     },
     "manifest.json": {
       "size": 296,
-      "sha256": "e0bcf9ab08381a5fa4f46cd907e7a186b440b6efc72b6d05447c9ec41f262a15"
+      "sha256": "619b1179b2d6cb46d834b6e49de144c519ad20195af424d796a5d7447a80e82e"
     }
   }
 }
