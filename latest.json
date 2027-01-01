@@ -1,19 +1,18 @@
 {
-  "version": "0.77.0",
+  "version": "0.78.0",
   "minAppVersion": "1.7.2",
   "notes": [
-    "Everything in Hydro log can now link together in your vault: projects, goals, habits, workouts, books, journal entries, money and more. Backlinks, the graph and click-through work.",
-    "Nothing is written until you say so. Press Show me on Home on your computer to see what it will do, with a full backup first.",
-    "Links go only into one marked block in each note. Text you wrote is never changed.",
-    "Each day's note gets a timeline of the day, with links to yesterday and tomorrow.",
-    "New Linked panel at the bottom of each page, with mentions you can link one by one.",
-    "Customize, Links: switch kinds on or off, rebuild, and check for broken links.",
-    "Update Hydro log on all your devices before you build the links."
+    "Starting focus now opens the project's page, with the micro goal you are working on lit up.",
+    "A small timer stays at the top right of every page, and comes back if Obsidian restarts. Pause, finish and log, +5 min, a 5 minute break, and log the micro goal too.",
+    "Focus mode: only your goals, the project's pages and a writing sheet over the Workstation world. Open it from the timer or with Cmd/Ctrl+Shift+F, leave with Esc.",
+    "What you write is saved to the page's own note as you type. If that note changed elsewhere, Hydro log asks first.",
+    "Start focus is also on district panels, task rows, quick add and Schedule blocks that belong to a project.",
+    "World settings: Start in focus mode, and Stay in focus mode after a session."
   ],
   "files": {
     "main.js": {
-      "size": 4199710,
-      "sha256": "34e25309378cea8a9fdd9a7c7d6045140ab03189aa6e4336c6b0597e6cde09fe"
+      "size": 4218687,
+      "sha256": "3fe6bf8a98c11865b544b9580eedaa413e2abf1d51c50750b54467b5b2636709"
     },
     "styles.css": {
       "size": 1161,
@@ -21,7 +20,7 @@
     },
     "manifest.json": {
       "size": 297,
-      "sha256": "cc400e6477c7bb8084eea49bb9ca121b0423a55e94a0779d6a1468724a80c01e"
+      "sha256": "d3f1bbc47e03764b560ec009252e14b6a4d59bdb820dd2cf38e2bcdea0183cfe"
     }
   }
 }
